@@ -4,6 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Capsule Pop – Privacy Policy</title>
+<script>
+(function () {
+  try {
+    if (/[?&]lang=en\b/.test(location.search)) return;
+    var pages = {tr:"privacy-tr.html",de:"privacy-de.html",es:"privacy-es.html",fr:"privacy-fr.html",it:"privacy-it.html",pt:"privacy-pt.html",ru:"privacy-ru.html",id:"privacy-id.html",ja:"privacy-ja.html",ko:"privacy-ko.html"};
+    var langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""]);
+    for (var i = 0; i < langs.length; i++) {
+      var l = String(langs[i]).toLowerCase();
+      if (l.indexOf("en") === 0) return;
+      if (l.indexOf("zh") === 0) { location.replace(/hant|tw|hk|mo/.test(l) ? "privacy-zh-hant.html" : "privacy-zh-hans.html"); return; }
+      var p = pages[l.split("-")[0]];
+      if (p) { location.replace(p); return; }
+    }
+  } catch (e) {}
+})();
+</script>
 <style>
 :root { --bg: #fff8ef; --text: #3a2e39; --muted: #7a6a78; --accent: #e04f75; --line: #f0dfcf; }
 @media (prefers-color-scheme: dark) {
@@ -18,23 +34,24 @@ h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1
 .lang { text-align: right; margin: 0; }
 a { color: var(--accent); }
 ul { padding-left: 1.2rem; }
+.lang { text-align: right; margin: 0 0 12px; line-height: 1.9; } .note { color: var(--muted); font-size: 0.9rem; font-style: italic; }
 </style>
 </head>
 <body>
 <main>
-<p class="lang"><a href="privacy-tr.html">Türkçe</a></p>
+<p class="lang"><strong>English</strong> · <a href="privacy-tr.html" lang="tr">Türkçe</a> · <a href="privacy-de.html" lang="de">Deutsch</a> · <a href="privacy-es.html" lang="es">Español</a> · <a href="privacy-fr.html" lang="fr">Français</a> · <a href="privacy-it.html" lang="it">Italiano</a> · <a href="privacy-pt.html" lang="pt-BR">Português</a> · <a href="privacy-ru.html" lang="ru">Русский</a> · <a href="privacy-id.html" lang="id">Bahasa Indonesia</a> · <a href="privacy-ja.html" lang="ja">日本語</a> · <a href="privacy-ko.html" lang="ko">한국어</a> · <a href="privacy-zh-hans.html" lang="zh-Hans">简体中文</a> · <a href="privacy-zh-hant.html" lang="zh-Hant">繁體中文</a></p>
 <h1>Capsule Pop – Privacy Policy</h1>
-<p class="meta">Effective date: 25 November 2026</p>
+<p class="meta">Effective date: 30 November 2026</p>
 
-<p>Capsule Pop ("the game") is made by an independent developer based in Çanakkale, Türkiye ("we"). This policy explains what information the game uses and why. The game has no accounts: we never ask for your name, email address or any other contact details.</p>
+<p>Capsule Pop ("the game") is made by its developer ("we"). This policy explains what information the game uses and why. The game has no accounts: we never ask for your name, email address or any other contact details.</p>
 
 <h2>1. Information stored only on your device</h2>
-<p>Your progress (levels, toys, coins, boosters, lives and Collector Pass progress), your settings (sound, music, vibration, colour symbols, language) and the purchases you made are saved on your device. This data is not sent to us. Uninstalling the game deletes it.</p>
+<p>Your progress (levels, toys, coins, boosters, lives and Collector Pass progress), your settings (sound, music, vibration, colour symbols, timer, effects, language) and the purchases you made are saved on your device. This data is not sent to us. Uninstalling the game deletes it.</p>
 
 <h2>2. Advertising (Google AdMob)</h2>
-<p>The game is free and shows ads through Google AdMob: optional rewarded videos (for example "Continue" or "+1 life") and, from level 20, occasional full-screen ads between levels. Players who bought "No Ads" or made any purchase do not see full-screen ads. To show and measure ads, Google may collect and process device identifiers (such as the Android Advertising ID or Apple's IDFA), IP address, approximate location derived from it, device and app information, and how you interact with ads.</p>
+<p>The game is free and shows ads through Google AdMob: optional rewarded videos (for example "Continue", "+1 life", extra coins after a win or a hint on a puzzle level) and, from level 8, occasional full-screen ads between levels. Players who bought "No Ads" or made any purchase do not see full-screen ads. To show and measure ads, Google may collect and process device identifiers (such as the Android Advertising ID or Apple's IDFA), IP address, approximate location derived from it, device and app information, and how you interact with ads.</p>
 <ul>
-  <li>Where the law requires it (for example in the European Economic Area, the UK and Switzerland), a consent message from Google's User Messaging Platform is shown before ads are requested. You can change your choice at any time in Settings &gt; Privacy.</li>
+  <li>Where the law requires it (for example in the European Economic Area, the UK and Switzerland), a consent message from Google's User Messaging Platform is shown before ads are requested. You can change your choice at any time in Settings &gt; Privacy Policy.</li>
   <li>On iOS, the App Tracking Transparency prompt asks for permission before the IDFA is used. If you decline, ads are not personalised with it.</li>
   <li>You can reset or limit your advertising ID in your device settings.</li>
 </ul>
@@ -44,27 +61,27 @@ ul { padding-left: 1.2rem; }
 <p>Optional purchases ("No Ads", bundles, coin packs, the Gold Pass) are processed by the Apple App Store or Google Play. We never receive your payment details; the store only tells the game that the purchase was made so it can be delivered and, where possible, restored.</p>
 <p>Purchases are handled through RevenueCat (RevenueCat, Inc., USA), a service that checks with the store that each purchase is genuine and delivers it. For this, RevenueCat receives a random, anonymous user ID created by the game, the purchase and store transaction details (product, price, currency, date, store, country) and basic device information (platform, OS and app version). It does not receive your name, email or payment details. See <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
 <p>The game has no account or login: everything you get in the game is kept only on the device it was installed on. Coins, boosters, lives, the Collector Pass (Gold Pass) and the rest of your progress, including what you bought with real money, are deleted for good if you uninstall the game, reset or replace your device, or clear the app's data. We cannot see or restore them, and they are not refunded.</p>
-<p>"No Ads" is the exception: it is a permanent purchase linked to your Apple ID or Google account. After reinstalling, or on a new device signed in with the same account, tap Settings &gt; Restore purchases and it comes back for free. The coins and boosters that came with a bundle are not restored.</p>
+<p>"No Ads" is the exception: it is a permanent purchase linked to your Apple ID or Google account. After reinstalling, or on a new device signed in with the same account, tap Settings &gt; More settings &gt; Restore No Ads and it comes back for free. The coins and boosters that came with a bundle are not restored.</p>
 
 <h2>4. Notifications</h2>
-<p>If you allow them, reminders (your next toy, your lives are full) are scheduled on your device as local notifications, never at night. Nothing is sent from a server. You can turn them off in your device settings.</p>
+<p>If you allow them, reminders (your next toy, your lives are full, and a reminder if you have not played for a few days) are scheduled on your device as local notifications, never at night. Nothing is sent from a server. You can turn them off in your device settings.</p>
 
 <h2>5. Install attribution (Tenjin) and analytics</h2>
-<p>To learn which advertising campaigns bring players to the game, the game uses Tenjin (Tenjin, Inc., USA), an install attribution service. <strong>Only if you allow it</strong> (in the privacy choices and, on iPhone, the "Allow tracking" prompt), the game sends Tenjin the device's advertising ID (Android Advertising ID or Apple IDFA, when available), a vendor ID, IP address, device and app information (model, OS, language, app version), the install source, and events such as the first launch, purchases and ad revenue amounts. Tenjin does not receive your name, email or payment details. If you do not allow it, nothing is sent. On iPhone, Apple's SKAdNetwork also sends anonymous install reports to Tenjin. You can change your choice any time in Settings &gt; Privacy. See <a href="https://tenjin.com/privacy/">Tenjin's privacy policy</a>.</p>
+<p>To learn which advertising campaigns bring players to the game, the game uses Tenjin (Tenjin, Inc., USA), an install attribution service. <strong>Only if you allow it</strong> (in the privacy choices and, on iPhone, the "Allow tracking" prompt), the game sends Tenjin the device's advertising ID (Android Advertising ID or Apple IDFA, when available), a vendor ID, IP address, device and app information (model, OS, language, app version), the install source, and events such as the first launch, purchases and ad revenue amounts. Tenjin does not receive your name, email or payment details. If you do not allow it, nothing is sent. On iPhone, Apple's SKAdNetwork also sends anonymous install reports to Tenjin. You can change your choice any time in Settings &gt; Privacy Policy. See <a href="https://tenjin.com/privacy/">Tenjin's privacy policy</a>.</p>
 <h2>5a. Game statistics (Google Firebase Analytics and Crashlytics)</h2>
 <p>To improve the game, it records anonymous gameplay statistics with Google Firebase (Google LLC, USA): which level you play, whether you win or lose and in how many seconds, how many attempts and shots it takes, which boosters you use, where you choose to watch an ad (for example "Continue" or "+1 life"), how long sessions last, and basic device and app information (model, OS, language, country, app version). Crash reports tell us where the game crashed. Firebase uses a random ID for the installation; it does not use your advertising ID for this, and we do not receive your name, email or contact details. These statistics are not used to show you personalised ads.</p>
 <ul>
-  <li>In most countries the statistics are on by default; you can turn them off in Settings &gt; Privacy.</li>
+  <li>In most countries the statistics are on by default; you can turn them off in Settings &gt; Privacy Policy.</li>
   <li>In the European Economic Area, the United Kingdom and Switzerland they need your permission. Until you give it, only counts without any ID are sent, and crash reports are off.</li>
 </ul>
 <p>See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>. Firebase keeps statistics for up to 14 months.</p>
-<p>Seasonal pictures (holiday themes and decorations) are downloaded from our public file host (GitHub Pages, GitHub, Inc., USA), which, like any web server, sees your IP address when they are fetched. No other data is sent.</p>
+<p>Seasonal pictures (holiday themes and decorations) and level updates are downloaded from our public file host (GitHub Pages, GitHub, Inc., USA), which, like any web server, sees your IP address when they are fetched. No other data is sent.</p>
 
 <h2>6. Children</h2>
 <p>The game is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child has provided personal information, contact us and we will help remove it.</p>
 
 <h2>7. Your rights</h2>
-<p>Depending on where you live (for example under the GDPR or Türkiye's KVKK) you may have the right to access, correct or delete data about you, or to object to its processing. The game keeps your game data only on your device. For advertising data you can reset your advertising ID, change your consent in Settings &gt; Privacy, or contact us and we will forward your request to Google.</p>
+<p>Depending on where you live (for example under the GDPR or Türkiye's KVKK) you may have the right to access, correct or delete data about you, or to object to its processing. The game keeps your game data only on your device. For advertising data you can reset your advertising ID, change your consent in Settings &gt; Privacy Policy, or contact us and we will forward your request to Google.</p>
 
 <h2>8. Changes</h2>
 <p>We may update this policy; the effective date above will change when we do.</p>
